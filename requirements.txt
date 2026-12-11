@@ -1,0 +1,10 @@
+Flask[async]
+requests
+aiohttp
+googleapis-common-protos
+pycryptodome
+protobuf
+Werkzeug
+
+# Optional production WSGI server for non-Vercel hosting
+gunicorn
